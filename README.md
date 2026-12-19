@@ -29,7 +29,7 @@ Vivo en Villa María, Córdoba (Argentina).
 
 | Proyecto | Qué hace | Tecnologías |
 |---|---|---|
-| [intercarreras](https://github.com/More2000/intercarreras) | Mascota virtual para Intercarreras 2024: cambia de estado según los datos que recibe y se cuida desde la web, con login y gráficos. | React, Vite, Ant Design, Auth0, Express, MongoDB |
+| [intercarreras](https://github.com/More2000/intercarreras) | Mascota virtual para Intercarreras 2024: cambia de estado según los datos que recibe y se cuida desde la web, con login y gráficos (proyecto en equipo). | React, Vite, Ant Design, Auth0, Express, MongoDB |
 | [trabajo_practico_2](https://github.com/More2000/trabajo_practico_2) | Microservicios que generan lecturas de temperatura y las mandan en tiempo real a una SPA que las grafica (trabajo práctico en equipo). | Node.js, Express, Socket.IO, JWT, PostgreSQL, MongoDB, React, Chart.js |
 | [trabajo_practico_3](https://github.com/More2000/trabajo_practico_3) | Gestor de tareas con dos microservicios que se comunican por gRPC y una API REST (trabajo práctico). | Node.js, Express, gRPC, MongoDB |
 | [tp1_programacion3](https://github.com/More2000/tp1_programacion3) | API REST sobre una base de la cátedra: le sumé una entidad relacionada con usuarios, documentación con Swagger y deploy en Vercel. | Node.js, Express, MongoDB, Auth0, Swagger |
